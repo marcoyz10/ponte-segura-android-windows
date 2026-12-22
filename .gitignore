@@ -1,0 +1,27 @@
+# Pastas locais privadas e quarentena
+ponte_quarentena/
+financas_privado/
+dados_privados/
+inbox_gastos/
+
+# Comprovantes e imagens reais
+*.pdf
+*.jpg
+*.jpeg
+*.png
+
+# Planilhas reais (mantenha apenas templates ou CSV fictício)
+*.xlsx
+*.xlsm
+*.xls
+!template_*.xlsx
+
+# CSVs pessoais (libera apenas o arquivo fictício de demonstração)
+*.csv
+!exemplo_anonimizado.csv
+
+# Arquivos internos do Syncthing e logs locais
+.stfolder/
+.stignore
+*.sync-conflict-*
+*.log
