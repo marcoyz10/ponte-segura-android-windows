@@ -1,0 +1,13 @@
+data;categoria;subcategoria;estabelecimento;forma_pagamento;valor;tipo
+2026-11-02;Alimentacao;Supermercado;Estabelecimento_01;Debito;148,90;variavel
+2026-11-04;Transporte;Combustivel;Estabelecimento_02;Credito;120,00;variavel
+2026-11-05;Moradia;Internet;Estabelecimento_03;Pix;109,90;fixo
+2026-11-08;Alimentacao;Restaurante;Estabelecimento_04;Debito;42,50;variavel
+2026-11-10;Educacao;Cursos;Estabelecimento_05;Credito;79,00;fixo
+2026-11-12;Saude;Farmacia;Estabelecimento_06;Debito;36,40;variavel
+2026-11-15;Tecnologia;Armazenamento;Estabelecimento_07;Credito;29,90;fixo
+2026-11-18;Transporte;Aplicativo;Estabelecimento_08;Pix;24,80;variavel
+2026-11-21;Alimentacao;Supermercado;Estabelecimento_01;Debito;164,20;variavel
+2026-11-25;Lazer;Cinema;Estabelecimento_09;Credito;54,00;variavel
+2026-12-01;Moradia;Energia;Estabelecimento_10;Pix;138,60;fixo
+2026-12-03;Alimentacao;Padaria;Estabelecimento_11;Debito;19,75;variavel
